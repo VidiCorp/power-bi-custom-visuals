@@ -1,0 +1,18 @@
+{
+  "visual": {
+    "name": "alignedLineTable",
+    "displayName": "Линии + таблица (общая ось X)",
+    "guid": "alignedLineTable7C1E5A9B2D3F4081",
+    "visualClassName": "Visual",
+    "version": "1.0.0.0",
+    "description": "Линейный график и таблица под ним на одной визуализации с совмещённой осью X",
+    "supportUrl": "https://example.com",
+    "gitHubUrl": ""
+  },
+  "apiVersion": "5.11.0",
+  "author": { "name": "BI Team", "email": "bi@example.com" },
+  "assets": { "icon": "assets/icon.png" },
+  "externalJS": [],
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "aligned-line-table",
+  "version": "1.0.0",
+  "description": "Line chart + table with a shared X axis (Power BI custom visual)",
+  "scripts": {
+    "start": "pbiviz start",
+    "package": "pbiviz package",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "powerbi-visuals-api": "~5.11.0",
+    "powerbi-visuals-utils-formattingmodel": "^6.0.0",
+    "powerbi-visuals-utils-formattingutils": "^6.0.0"
+  },
+  "devDependencies": {
+    "powerbi-visuals-tools": "^7.0.0",
+    "typescript": "^5.4.0"
+  }
+}

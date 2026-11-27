@@ -1,0 +1,6 @@
+[legend: Year ● 2025 ● 2026]
+ ┌ plot (lines, shared X) ───────────────┐
+ │                                       │
+ ├ header: Year | Jan Feb ... Dec | Total ┤
+ │ 2025 | 17% 30% ...            | 15%   │
+ │ 2026 | -4% -3% ...            |  2%   │

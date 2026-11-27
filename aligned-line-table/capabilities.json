@@ -1,0 +1,78 @@
+{
+  "dataRoles": [
+    { "name": "category", "displayName": "Ось X (период)", "kind": "Grouping" },
+    { "name": "series", "displayName": "Серии (линии / строки таблицы)", "kind": "Grouping" },
+    { "name": "values", "displayName": "Значения (1-е → линии, 2-е → таблица)", "kind": "Measure" }
+  ],
+  "dataViewMappings": [
+    {
+      "matrix": {
+        "rows": {
+          "for": { "in": "series" },
+          "dataReductionAlgorithm": { "window": { "count": 500 } }
+        },
+        "columns": {
+          "for": { "in": "category" },
+          "dataReductionAlgorithm": { "window": { "count": 500 } }
+        },
+        "values": { "for": { "in": "values" } }
+      }
+    }
+  ],
+  "objects": {
+    "legend": {
+      "displayName": "Легенда",
+      "properties": {
+        "show": { "type": { "bool": true } },
+        "fontSize": { "type": { "numeric": true } }
+      }
+    },
+    "axis": {
+      "displayName": "Оси",
+      "properties": {
+        "fontSize": { "type": { "numeric": true } },
+        "showYAxis": { "type": { "bool": true } },
+        "showGridlines": { "type": { "bool": true } },
+        "startFromZero": { "type": { "bool": true } }
+      }
+    },
+    "lines": {
+      "displayName": "Линии",
+      "properties": {
+        "width": { "type": { "numeric": true } },
+        "showMarkers": { "type": { "bool": true } },
+        "showLabels": { "type": { "bool": true } },
+        "labelFontSize": { "type": { "numeric": true } },
+        "showHoverBand": { "type": { "bool": true } }
+      }
+    },
+    "table": {
+      "displayName": "Таблица",
+      "properties": {
+        "fontSize": { "type": { "numeric": true } },
+        "rowHeight": { "type": { "numeric": true } },
+        "showSwatch": { "type": { "bool": true } },
+        "showTotal": { "type": { "bool": true } },
+        "totalMode": {
+          "type": {
+            "enumeration": [
+              { "value": "model", "displayName": "Из модели (мера на уровне итога)" },
+              { "value": "sum", "displayName": "Сумма по периодам" },
+              { "value": "avg", "displayName": "Среднее по периодам" }
+            ]
+          }
+        },
+        "totalTitle": { "type": { "text": true } }
+      }
+    },
+    "conditional": {
+      "displayName": "Условное форматирование ячеек",
+      "properties": {
+        "enabled": { "type": { "bool": true } },
+        "positiveColor": { "type": { "fill": { "solid": { "color": true } } } },
+        "negativeColor": { "type": { "fill": { "solid": { "color": true } } } }
+      }
+    }
+  },
+  "privileges": []
+}
